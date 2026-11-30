@@ -11,8 +11,12 @@ content:
         - year
         - title
         - folderName
-      sort: year
-      order: desc
+      sort:
+        - year
+        - title
+      default:
+        sort: year
+        order: desc
     fields:
       - name: year
         label: Project Year
@@ -102,17 +106,17 @@ content:
             required: true
             options:
               values:
-                - .pdf
-                - .docx
-                - .doc
-                - .csv
-                - .xlsx
-                - .do
-                - .ipynb
-                - .R
-                - .py
-                - .png
-                - .zip
+                - ".pdf"
+                - ".docx"
+                - ".doc"
+                - ".csv"
+                - ".xlsx"
+                - ".do"
+                - ".ipynb"
+                - ".R"
+                - ".py"
+                - ".png"
+                - ".zip"
 
           - name: access
             label: Access Level
