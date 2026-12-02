@@ -35,7 +35,7 @@ content:
         type: string
         required: true
         pattern:
-          regex: "^[A-Z0-9_]+_\\d{4}$"
+          regex: "^[A-Za-z0-9_]+_\\d{4}$"
           message: "Use UPPERCASE_CODE_YEAR format (e.g. CHORUS_2020 or USAID_HL_2024)."
         description: "Must match OneDrive code in UPPERCASE_YEAR format (e.g. CHORUS_2020)."
 
