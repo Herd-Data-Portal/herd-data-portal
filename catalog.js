@@ -2973,7 +2973,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2018,
-      "title": "TB Tobacco",
+      "title": "Tuberculosis and Tobacco (TB & Tobacco) ",
       "folderName": "TB_Tobacco_2018",
       "themes": [
         "Health Systems Strengthening"
