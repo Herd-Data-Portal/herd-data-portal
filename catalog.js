@@ -3883,7 +3883,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "RiNGS",
+      "title": "Research in Gender and Ethics: Building Stronger Health Systems (RinGs)",
       "folderName": "RiNGS_2016",
       "themes": [
         "Health Systems Strengthening"
