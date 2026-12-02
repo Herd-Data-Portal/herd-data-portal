@@ -1350,7 +1350,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "USAID HL",
+      "title": "USAID Health Learning (USAID HL)",
       "folderName": "USAID_HL_2024",
       "themes": [
         "Health Systems Strengthening"
