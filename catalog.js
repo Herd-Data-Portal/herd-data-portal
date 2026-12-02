@@ -2553,7 +2553,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2019,
-      "title": "MDA Pre TAS",
+      "title": "Mass Drug Administration — Pre-Transmission Assessment Survey (MDA Pre-TAS)",
       "folderName": "MDA_Pre_TAS_2019",
       "themes": [
         "Health Systems Strengthening"
