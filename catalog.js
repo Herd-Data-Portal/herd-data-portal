@@ -4583,7 +4583,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2015,
-      "title": "VAWG",
+      "title": "Violence Against Women and Girls (VAWG)",
       "folderName": "VAWG_2015",
       "themes": [
         "Livelihoods and Health"
