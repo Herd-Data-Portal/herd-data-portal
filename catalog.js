@@ -1590,7 +1590,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2022,
-      "title": "DARWIN",
+      "title": "Darwin Initiative Nepal Pollination Project (DARWIN)",
       "folderName": "DARWIN_2022",
       "themes": [
         "Climate Change and Health"
