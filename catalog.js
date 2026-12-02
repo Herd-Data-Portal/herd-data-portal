@@ -2010,7 +2010,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2020,
-      "title": "Antimicrobial Resistance — Arts and Humanities Research Council (AMR-AHRC)",
+      "title": "Antimicrobial Resistance - Arts and Humanities Research Council (AMR-AHRC)",
       "folderName": "AMR_AHRC_2020",
       "themes": [
         "Antimicrobial Resistance (AMR)"
