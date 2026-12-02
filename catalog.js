@@ -790,7 +790,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "Climate FCDO",
+      "title": "Climate Change and Health Study (FCDO)",
       "folderName": "Climate_FCDO_2024",
       "themes": [
         "Climate Change and Health"
