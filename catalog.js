@@ -930,7 +930,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "KFW Sector Study",
+      "title": "KfW Health Sector Study",
       "folderName": "KFW_Sector_Study_2024",
       "themes": [
         "Health Systems Strengthening"
