@@ -3463,7 +3463,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "SUE",
+      "title": "Surveys for Urban Equity (SUE)",
       "folderName": "SUE_2017",
       "themes": [
         "Health Systems Strengthening"
