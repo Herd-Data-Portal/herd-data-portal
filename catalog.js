@@ -1660,7 +1660,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2022,
-      "title": "USAID HPSRI",
+      "title": "USAID Health Policy and Systems Research Institutions (USAID HPSRIs) ",
       "folderName": "USAID_HPSRI_2022",
       "themes": [
         "Health Systems Strengthening"
