@@ -3953,7 +3953,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "Save The Children",
+      "title": "Save the Children Study ",
       "folderName": "Save_The_Children_2016",
       "themes": [
         "Health Systems Strengthening"
