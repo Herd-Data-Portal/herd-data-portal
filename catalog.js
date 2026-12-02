@@ -720,7 +720,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "Antimicrobial Resistance (Stewardship)",
+      "title": "Antimicrobial Resistance (AMR Stewardship)",
       "folderName": "AMR_Stewardship_2024",
       "themes": [
         "Antimicrobial Resistance (AMR)"
