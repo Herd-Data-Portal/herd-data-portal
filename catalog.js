@@ -3253,76 +3253,6 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "MANTRA",
-      "folderName": "MANTRA_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "MANTRA (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
       "title": "Medic Mobile",
       "folderName": "Medic_Mobile_2017",
       "themes": [
@@ -3387,6 +3317,76 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Medic Mobile (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Mobile Gamified App for Maternal, Child Health & Geohazards (MANTRA)",
+      "folderName": "MANTRA_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "MANTRA (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
