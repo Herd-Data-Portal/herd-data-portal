@@ -3393,7 +3393,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "NHSSP",
+      "title": "Nepal Health Sector Support Programme (NHSSP)",
       "folderName": "NHSSP_2017",
       "themes": [
         "Health Systems Strengthening"
