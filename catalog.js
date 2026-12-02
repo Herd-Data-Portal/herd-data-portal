@@ -336,7 +336,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2025,
-      "title": "Innovation Fund (UDI)",
+      "title": "Innovation Fund Urban Deprivation Index (UDI)",
       "folderName": "INNOVATION_FUND_UDI_2025",
       "themes": [
         "Health Systems Strengthening"
