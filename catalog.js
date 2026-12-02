@@ -1870,7 +1870,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2021,
-      "title": "NENAP",
+      "title": "Nepal's Every Newborn Action Plan (NENAP) Implementation Plan (NENAP)",
       "folderName": "NENAP_2021",
       "themes": [
         "Health Systems Strengthening"
