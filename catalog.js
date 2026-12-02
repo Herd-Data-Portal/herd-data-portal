@@ -1280,7 +1280,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "SSB",
+      "title": "Sugar-Sweetened Beverages (SSB) Packaging, Labelling & Policy Study (SSB)",
       "folderName": "SSB_2024",
       "themes": [
         "Health Systems Strengthening"
