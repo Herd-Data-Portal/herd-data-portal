@@ -4163,7 +4163,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "UNOPS NRA",
+      "title": "UNOPS / National Reconstruction Authority (NRA) Hazard & Infrastructure Assessment (UNOPS NRA)",
       "folderName": "UNOPS_NRA_2016",
       "themes": [
         "Health Systems Strengthening"
