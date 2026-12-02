@@ -1210,7 +1210,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "REACT",
+      "title": "Resilient and Equitable Health Workforce to Address Climate Threats (REACT)",
       "folderName": "REACT_2024",
       "themes": [
         "Health Systems Strengthening"
