@@ -1800,7 +1800,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2021,
-      "title": "COSTAR",
+      "title": "Community Solutions to Antimicrobial Resistance (COSTAR)",
       "folderName": "COSTAR_2021",
       "themes": [
         "Health Systems Strengthening"
