@@ -3043,7 +3043,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "COMDIS HSD",
+      "title": "Communicable Diseases: Health Service Delivery (COMDIS-HSD)",
       "folderName": "COMDIS_HSD_2017",
       "themes": [
         "Health Systems Strengthening"
