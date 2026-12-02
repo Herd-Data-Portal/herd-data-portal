@@ -2271,7 +2271,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2020,
-      "title": "Micro Poll",
+      "title": "Micro Poll Project",
       "folderName": "Micro_Poll_2020",
       "themes": [
         "Health Systems Strengthening"
