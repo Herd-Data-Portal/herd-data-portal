@@ -3743,7 +3743,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "NHSSPIP",
+      "title": "Nepal Health Sector Support Programme Implementation Plan (NHSSPIP)",
       "folderName": "NHSSPIP_2016",
       "themes": [
         "Health Systems Strengthening"
