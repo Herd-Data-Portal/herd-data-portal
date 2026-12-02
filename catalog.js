@@ -3043,76 +3043,6 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "CARAN",
-      "folderName": "CARAN_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "CARAN (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
       "title": "COMDIS HSD",
       "folderName": "COMDIS_HSD_2017",
       "themes": [
@@ -3177,6 +3107,76 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "COMDIS HSD (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Community Arts Against Antibiotic Resistance in Nepal (CARAN)",
+      "folderName": "CARAN_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "CARAN (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
