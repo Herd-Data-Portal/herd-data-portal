@@ -3603,7 +3603,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "HW Job Satisfaction (UCL)",
+      "title": "Health Worker Job Satisfaction Study (UCL)",
       "folderName": "HW_Jobsatisfaction_UCL_2016",
       "themes": [
         "Health Systems Strengthening"
