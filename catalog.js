@@ -24,7 +24,8 @@ window.HERD_CATALOG = {
       "title": "DARWIN Extra",
       "folderName": "DARWIN_Extra_2025",
       "themes": [
-        "Climate Change and Health"
+        "Climate Change and Health",
+        "Nutrition"
       ],
       "folders": [
         {
