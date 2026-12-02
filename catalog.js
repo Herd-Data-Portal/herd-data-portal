@@ -1940,7 +1940,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2021,
-      "title": "Political Economy (WHO)",
+      "title": "Political Economy Analysis (WHO)",
       "folderName": "Political_Economy_WHO_2021",
       "themes": [
         "Health Systems Strengthening"
