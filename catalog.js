@@ -3253,7 +3253,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "Medic Mobile",
+      "title": "Medic Mobile Evaluation / Study (Medic Mobile)",
       "folderName": "Medic_Mobile_2017",
       "themes": [
         "Digital Solution"
