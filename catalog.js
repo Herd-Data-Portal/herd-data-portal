@@ -4023,7 +4023,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "Tobacco Cessation",
+      "title": "Tobacco Cessation Behaviour Change Intervention (Tobacco Cessation)",
       "folderName": "Tobacco_Cessation_2016",
       "themes": [
         "Health Systems Strengthening"
