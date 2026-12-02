@@ -266,7 +266,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2025,
-      "title": "EQ5D",
+      "title": "EQ-5D-5L Value Set for Adult Population in Nepal (EQ5D)",
       "folderName": "EQ5D_2025",
       "themes": [
         "Health Systems Strengthening"
