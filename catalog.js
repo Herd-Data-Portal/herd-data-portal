@@ -3533,7 +3533,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2016,
-      "title": "Diabetes Denmark",
+      "title": "Diabetes Study (Denmark Collaboration)",
       "folderName": "Diabetes_Denmark_2016",
       "themes": [
         "Health Systems Strengthening"
