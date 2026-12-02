@@ -406,7 +406,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2025,
-      "title": "PITCH",
+      "title": "Policy Impacts through Systems Thinking in Climate and Health (PITCH)",
       "folderName": "PITCH_2025",
       "themes": [
         "Health Systems Strengthening"
