@@ -2010,76 +2010,6 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2020,
-      "title": "AMR MRC",
-      "folderName": "AMR_MRC_2020",
-      "themes": [
-        "Antimicrobial Resistance (AMR)"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "AMR MRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2020,
       "title": "Antimicrobial Resistance — Arts and Humanities Research Council (AMR-AHRC)",
       "folderName": "AMR_AHRC_2020",
       "themes": [
@@ -2144,6 +2074,76 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "AMR AHRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2020,
+      "title": "Antimicrobial Resistance — Medical Research Council (AMR-MRC)",
+      "folderName": "AMR_MRC_2020",
+      "themes": [
+        "Antimicrobial Resistance (AMR)"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "AMR MRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
