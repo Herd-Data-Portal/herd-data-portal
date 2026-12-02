@@ -3183,7 +3183,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2017,
-      "title": "Inspire2Care",
+      "title": "Inspire2Care - Disability Prevention and Rehabilitation Programme (Inspire2Care)",
       "folderName": "Inspire2Care_2017",
       "themes": [
         "Health Systems Strengthening"
