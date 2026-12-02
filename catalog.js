@@ -21,7 +21,7 @@ window.HERD_CATALOG = {
   "projects": [
     {
       "year": 2025,
-      "title": "DARWIN Extra",
+      "title": "Darwin Initiative Nepal Pollination Project Extra",
       "folderName": "DARWIN_Extra_2025",
       "themes": [
         "Climate Change and Health",
