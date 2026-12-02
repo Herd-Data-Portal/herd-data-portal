@@ -860,7 +860,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "GEAR UP",
+      "title": "Gender and Equity within Antimicrobial Resistance Programming (GEAR UP)",
       "folderName": "GEAR_UP_2024",
       "themes": [
         "Health Systems Strengthening"
