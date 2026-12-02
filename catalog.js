@@ -476,7 +476,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2025,
-      "title": "YourVoice TB",
+      "title": "YourVoice-TB: Arts-Based Mixed-Methods Study on TB Treatment (YourVoice TB)",
       "folderName": "Yourvoice_TB_2025",
       "themes": [
         "Health Systems Strengthening"
