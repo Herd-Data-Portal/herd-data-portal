@@ -2623,7 +2623,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2019,
-      "title": "WHO TDR Toolkit",
+      "title": "WHO-TDR Toolkit on Intersectional Gender Analysis (WHO TDR Toolkit)",
       "folderName": "WHO_TDR_Toolkit_2019",
       "themes": [
         "Health Systems Strengthening"
