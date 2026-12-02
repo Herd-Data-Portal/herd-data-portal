@@ -2763,7 +2763,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2018,
-      "title": "CAPPT MRC",
+      "title": "Comprehensive Anaemia Programme and Personalized Therapies (CAPPT MRC)",
       "folderName": "CAPPT_MRC_2018",
       "themes": [
         "Health Systems Strengthening"
