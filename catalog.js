@@ -546,76 +546,6 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "AMR Stewardship",
-      "folderName": "AMR_Stewardship_2024",
-      "themes": [
-        "Antimicrobial Resistance (AMR)"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "AMR Stewardship (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2024,
       "title": "Analysis for Action (A4A)",
       "folderName": "A4A_2024",
       "themes": [
@@ -787,6 +717,76 @@ window.HERD_CATALOG = {
           "publicUrl": ""
         }
       ]
+    },
+    {
+      "year": 2024,
+      "title": "Antimicrobial Resistance (Stewardship)",
+      "folderName": "AMR_Stewardship_2024",
+      "themes": [
+        "Antimicrobial Resistance (AMR)"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "AMR Stewardship (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
     },
     {
       "year": 2024,
