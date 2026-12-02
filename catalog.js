@@ -4653,7 +4653,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2014,
-      "title": "Family Planning",
+      "title": "Access to Family Planning Services Study (DFID/USAID)",
       "folderName": "Family_Planning_2014",
       "themes": [
         "Health Systems Strengthening"
