@@ -2693,7 +2693,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2018,
-      "title": "ARIDA",
+      "title": "Acute Respiratory Infection Diagnostic Aid (ARIDA)",
       "folderName": "ARIDA_2018",
       "themes": [
         "Health Systems Strengthening"
