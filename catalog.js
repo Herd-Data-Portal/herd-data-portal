@@ -4303,7 +4303,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2015,
-      "title": "Menstrual Hygiene",
+      "title": "Menstrual Hygiene Study",
       "folderName": "Menstural_hygine_2015",
       "themes": [
         "Livelihoods and Health"
