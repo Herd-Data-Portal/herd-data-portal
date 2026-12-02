@@ -4513,7 +4513,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2015,
-      "title": "UNOPS",
+      "title": "UNOPS Post-Earthquake / Infrastructure Assessment (UNOPS)",
       "folderName": "UNOPS_2015",
       "themes": [
         "Health Systems Strengthening"
