@@ -20,12 +20,11 @@ window.HERD_CATALOG = {
   "requestFormUrl": "https://forms.cloud.microsoft/r/sdQecHfi3H",
   "projects": [
     {
-      "year": 2025,
-      "title": "Darwin Initiative Nepal Pollination Project Extra (DARWIN Extra)",
-      "folderName": "DARWIN_Extra_2025",
+      "year": 2021,
+      "title": "ACCESS",
+      "folderName": "ACCESS_2021",
       "themes": [
-        "Climate Change and Health",
-        "Nutrition"
+        "Health Systems Strengthening"
       ],
       "folders": [
         {
@@ -85,189 +84,15 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "DARWIN Extra (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "ACCESS (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
     },
     {
-      "year": 2025,
-      "title": "Dialogue for Innovation and Impact (D4I) ",
-      "folderName": "D4I_2025",
-      "themes": [
-        "Livelihoods and Health",
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Federalism has reshaped Nepal’s health system, creating opportunities for more responsive services while adding complexity in coordination, governance, financing, and health workforce management at subnational levels. As Nepal prepares to graduate from Least Developed Country (LDC) status in 2026, strengthening the health system is essential for advancing Universal Health Coverage (UHC) and Sustainable Development Goals (SDGs). Addressing these challenges requires evidence-driven reforms, particularly in two critical areas: Human Resources for Health (HRH) and Health Taxation (HT). HRH shortages, maldistribution, weak retention, and fragmented planning continue to constrain service delivery. At the same time, HT remains an underused tool for reducing Non-Communicable Disease (NCD) risks and expanding fiscal space, as current taxes on tobacco, alcohol, SSBs and limited efforts on Industrially produced trans-fat (iTFA) elimination remain fragmented and weakly enforced.",
-      "types": [
-        {
-          "name": ".docx",
-          "count": 6
-        },
-        {
-          "name": ".xlsx",
-          "count": 2
-        },
-        {
-          "name": ".ipynb",
-          "count": 2
-        }
-      ],
-      "groups": [
-        {
-          "name": "Datasets",
-          "count": 8
-        },
-        {
-          "name": "Report",
-          "count": 2
-        }
-      ],
-      "files": [
-        {
-          "name": "D4I HRH Rapid Market Analysis Questionnaire",
-          "group": "Datasets",
-          "subfolder": "Quantitative Tools",
-          "type": ".docx",
-          "access": "public",
-          "publicUrl": "https://zenodo.org/records/24490065/files/Nepal%20HRH%20Rapid%20Market%20Analysis_27Jan.docx?download=1"
-        },
-        {
-          "name": "HRH_KII for Health Office",
-          "group": "Datasets",
-          "subfolder": "Qualitative Tools",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "KII- HRH- Hospitals",
-          "group": "Datasets",
-          "subfolder": "Qualitative Tools",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "D4I Final Datasets",
-          "group": "Datasets",
-          "subfolder": "Final datasets",
-          "type": ".xlsx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "HRH Study",
-          "group": "Datasets",
-          "subfolder": "Qualitative Tools",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "Top diseases",
-          "group": "Datasets",
-          "subfolder": "Raw datasets",
-          "type": ".xlsx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "D4I HRH Python code",
-          "group": "Datasets",
-          "subfolder": "Syntax",
-          "type": ".ipynb",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "D4I HRH Visuzalition (Matplotlib and Seaborn)",
-          "group": "Datasets",
-          "subfolder": "Syntax",
-          "type": ".ipynb",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "Quarterly Technical Report (Jan-March 2026)",
-          "group": "Report",
-          "subfolder": "",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "Rapid HRH Market Analysis Report_3.30.2026",
-          "group": "Report",
-          "subfolder": "",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        }
-      ]
-    },
-    {
-      "year": 2025,
-      "title": "EQ-5D-5L Value Set for Adult Population in Nepal (EQ5D)",
-      "folderName": "EQ5D_2025",
+      "year": 2014,
+      "title": "Access to Family Planning Services Study (DFID/USAID)",
+      "folderName": "Family_Planning_2014",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -329,15 +154,15 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "EQ5D (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "Family Planning (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
     },
     {
-      "year": 2025,
-      "title": "Innovation Fund Urban Deprivation Index (UDI)",
-      "folderName": "INNOVATION_FUND_UDI_2025",
+      "year": 2018,
+      "title": "Acute Respiratory Infection Diagnostic Aid (ARIDA)",
+      "folderName": "ARIDA_2018",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -399,147 +224,7 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "Innovation Fund (UDI) (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2025,
-      "title": "Policy Impacts through Systems Thinking in Climate and Health (PITCH)",
-      "folderName": "PITCH_2025",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "PITCH (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2025,
-      "title": "YourVoice-TB: Arts-Based Mixed-Methods Study on TB Treatment (YourVoice TB)",
-      "folderName": "Yourvoice_TB_2025",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "YourVoice TB (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "ARIDA (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -789,6 +474,146 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2020,
+      "title": "Antimicrobial Resistance - Arts and Humanities Research Council (AMR-AHRC)",
+      "folderName": "AMR_AHRC_2020",
+      "themes": [
+        "Antimicrobial Resistance (AMR)"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "AMR AHRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2020,
+      "title": "Antimicrobial Resistance — Medical Research Council (AMR-MRC)",
+      "folderName": "AMR_MRC_2020",
+      "themes": [
+        "Antimicrobial Resistance (AMR)"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "AMR MRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
       "year": 2024,
       "title": "Climate Change and Health Study (FCDO)",
       "folderName": "Climate_FCDO_2024",
@@ -854,6 +679,932 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Climate FCDO (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Communicable Diseases: Health Service Delivery (COMDIS-HSD)",
+      "folderName": "COMDIS_HSD_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "COMDIS HSD (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Community Arts Against Antibiotic Resistance in Nepal (CARAN)",
+      "folderName": "CARAN_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "CARAN (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2021,
+      "title": "Community Solutions to Antimicrobial Resistance (COSTAR)",
+      "folderName": "COSTAR_2021",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "COSTAR (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2020,
+      "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS)",
+      "folderName": "CHORUS_2020",
+      "themes": [
+        "Digital Solution"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "CHORUS is a community health research project conducted in Budhanilkantha Ward 4 & 7. It includes household census data, family health records, GPS mapping data, and analysis code. Report and summary outputs are available; full datasets are available on request.",
+      "types": [
+        {
+          "name": ".pdf",
+          "count": 1
+        },
+        {
+          "name": ".docx",
+          "count": 1
+        },
+        {
+          "name": ".csv",
+          "count": 1
+        }
+      ],
+      "groups": [
+        {
+          "name": "Report",
+          "count": 1
+        },
+        {
+          "name": "Tools",
+          "count": 1
+        },
+        {
+          "name": "Datasets",
+          "count": 1
+        }
+      ],
+      "files": [
+        {
+          "name": "CHORUS Report",
+          "group": "Report",
+          "subfolder": "",
+          "type": ".pdf",
+          "access": "public",
+          "publicUrl": "https://zenodo.org/records/24332463/files/chorus-report.pdf?download=1"
+        },
+        {
+          "name": "Survey Questionnaire",
+          "group": "Tools",
+          "subfolder": "Quantitative Tools",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Household Survey Data",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "title": "Comprehensive Anaemia Programme and Personalized Therapies (CAPPT MRC)",
+      "folderName": "CAPPT_MRC_2018",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "CAPPT MRC (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2022,
+      "title": "Darwin Initiative Nepal Pollination Project (DARWIN)",
+      "folderName": "DARWIN_2022",
+      "themes": [
+        "Climate Change and Health"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "DARWIN (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2025,
+      "title": "Darwin Initiative Nepal Pollination Project Extra (DARWIN Extra)",
+      "folderName": "DARWIN_Extra_2025",
+      "themes": [
+        "Climate Change and Health",
+        "Nutrition"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "DARWIN Extra (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2016,
+      "title": "Diabetes Study (Denmark Collaboration)",
+      "folderName": "Diabetes_Denmark_2016",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Diabetes Denmark (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2025,
+      "title": "Dialogue for Innovation and Impact (D4I) ",
+      "folderName": "D4I_2025",
+      "themes": [
+        "Livelihoods and Health",
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Federalism has reshaped Nepal’s health system, creating opportunities for more responsive services while adding complexity in coordination, governance, financing, and health workforce management at subnational levels. As Nepal prepares to graduate from Least Developed Country (LDC) status in 2026, strengthening the health system is essential for advancing Universal Health Coverage (UHC) and Sustainable Development Goals (SDGs). Addressing these challenges requires evidence-driven reforms, particularly in two critical areas: Human Resources for Health (HRH) and Health Taxation (HT). HRH shortages, maldistribution, weak retention, and fragmented planning continue to constrain service delivery. At the same time, HT remains an underused tool for reducing Non-Communicable Disease (NCD) risks and expanding fiscal space, as current taxes on tobacco, alcohol, SSBs and limited efforts on Industrially produced trans-fat (iTFA) elimination remain fragmented and weakly enforced.",
+      "types": [
+        {
+          "name": ".docx",
+          "count": 6
+        },
+        {
+          "name": ".xlsx",
+          "count": 2
+        },
+        {
+          "name": ".ipynb",
+          "count": 2
+        }
+      ],
+      "groups": [
+        {
+          "name": "Datasets",
+          "count": 8
+        },
+        {
+          "name": "Report",
+          "count": 2
+        }
+      ],
+      "files": [
+        {
+          "name": "D4I HRH Rapid Market Analysis Questionnaire",
+          "group": "Datasets",
+          "subfolder": "Quantitative Tools",
+          "type": ".docx",
+          "access": "public",
+          "publicUrl": "https://zenodo.org/records/24490065/files/Nepal%20HRH%20Rapid%20Market%20Analysis_27Jan.docx?download=1"
+        },
+        {
+          "name": "HRH_KII for Health Office",
+          "group": "Datasets",
+          "subfolder": "Qualitative Tools",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "KII- HRH- Hospitals",
+          "group": "Datasets",
+          "subfolder": "Qualitative Tools",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "D4I Final Datasets",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "HRH Study",
+          "group": "Datasets",
+          "subfolder": "Qualitative Tools",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Top diseases",
+          "group": "Datasets",
+          "subfolder": "Raw datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "D4I HRH Python code",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".ipynb",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "D4I HRH Visuzalition (Matplotlib and Seaborn)",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".ipynb",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Quarterly Technical Report (Jan-March 2026)",
+          "group": "Report",
+          "subfolder": "",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Rapid HRH Market Analysis Report_3.30.2026",
+          "group": "Report",
+          "subfolder": "",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "EQ-5D-5L Value Set for Adult Population in Nepal (EQ5D)",
+      "folderName": "EQ5D_2025",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "EQ5D (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2015,
+      "title": "FACT",
+      "folderName": "FACT_2015",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "FACT (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -929,6 +1680,426 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2018,
+      "title": "Health Facility Stock-Out Survey",
+      "folderName": "Stock_Out_Survey_2018",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Stock Out Survey (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2016,
+      "title": "Health Worker Job Satisfaction Study (UCL)",
+      "folderName": "HW_Jobsatisfaction_UCL_2016",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "HW Job Satisfaction (UCL) (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2016,
+      "title": "Injury Survey",
+      "folderName": "Injury_Survey_2016",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Injury Survey (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2025,
+      "title": "Innovation Fund Urban Deprivation Index (UDI)",
+      "folderName": "INNOVATION_FUND_UDI_2025",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Innovation Fund (UDI) (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Inspire2Care - Disability Prevention and Rehabilitation Programme (Inspire2Care)",
+      "folderName": "Inspire2Care_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Inspire2Care (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2018,
+      "title": "Jeevan Shakti Mela",
+      "folderName": "Jeevan_Shakti_Mela_2018",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Jeevan Shakti Mela (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
       "year": 2024,
       "title": "KfW Health Sector Study",
       "folderName": "KFW_Sector_Study_2024",
@@ -994,6 +2165,636 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "KFW Sector Study (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2019,
+      "title": "Mass Drug Administration — Pre-Transmission Assessment Survey (MDA Pre-TAS)",
+      "folderName": "MDA_Pre_TAS_2019",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "MDA Pre TAS (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Medic Mobile Evaluation / Study (Medic Mobile)",
+      "folderName": "Medic_Mobile_2017",
+      "themes": [
+        "Digital Solution"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Medic Mobile (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2015,
+      "title": "Menstrual Hygiene Study",
+      "folderName": "Menstural_hygine_2015",
+      "themes": [
+        "Livelihoods and Health"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Menstrual Hygiene (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2020,
+      "title": "Micro Poll Project",
+      "folderName": "Micro_Poll_2020",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Micro Poll (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Mobile Gamified App for Maternal, Child Health & Geohazards (MANTRA)",
+      "folderName": "MANTRA_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "MANTRA (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Nepal Health Sector Support Programme (NHSSP)",
+      "folderName": "NHSSP_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "NHSSP (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2016,
+      "title": "Nepal Health Sector Support Programme Implementation Plan (NHSSPIP)",
+      "folderName": "NHSSPIP_2016",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "NHSSPIP (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2021,
+      "title": "Nepal's Every Newborn Action Plan (NENAP) Implementation Plan (NENAP)",
+      "folderName": "NENAP_2021",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "NENAP (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2016,
+      "title": "Non-Communicable Diseases - Asia Pacific Observatory (NCD-APO)",
+      "folderName": "NCD_APO_2016",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "NCD APO (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -1209,216 +3010,6 @@ window.HERD_CATALOG = {
       ]
     },
     {
-      "year": 2024,
-      "title": "Resilient and Equitable Health Workforce to Address Climate Threats (REACT)",
-      "folderName": "REACT_2024",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "REACT (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2024,
-      "title": "Sugar-Sweetened Beverages (SSB) Packaging, Labelling & Policy Study (SSB)",
-      "folderName": "SSB_2024",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "SSB (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2024,
-      "title": "USAID Health Learning (USAID HL)",
-      "folderName": "USAID_HL_2024",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "USAID HL (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
       "year": 2023,
       "title": "Peoples’ Voice Survey (PVS)",
       "folderName": "PVS_2023",
@@ -1589,79 +3180,9 @@ window.HERD_CATALOG = {
       ]
     },
     {
-      "year": 2022,
-      "title": "Darwin Initiative Nepal Pollination Project (DARWIN)",
-      "folderName": "DARWIN_2022",
-      "themes": [
-        "Climate Change and Health"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "DARWIN (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2022,
-      "title": "USAID Health Policy and Systems Research Institutions (USAID HPSRIs) ",
-      "folderName": "USAID_HPSRI_2022",
+      "year": 2025,
+      "title": "Policy Impacts through Systems Thinking in Climate and Health (PITCH)",
+      "folderName": "PITCH_2025",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -1723,217 +3244,7 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "USAID HPSRI (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2021,
-      "title": "ACCESS",
-      "folderName": "ACCESS_2021",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "ACCESS (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2021,
-      "title": "Community Solutions to Antimicrobial Resistance (COSTAR)",
-      "folderName": "COSTAR_2021",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "COSTAR (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2021,
-      "title": "Nepal's Every Newborn Action Plan (NENAP) Implementation Plan (NENAP)",
-      "folderName": "NENAP_2021",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "NENAP (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "PITCH (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -2004,337 +3315,6 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Political Economy (WHO) (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2020,
-      "title": "Antimicrobial Resistance - Arts and Humanities Research Council (AMR-AHRC)",
-      "folderName": "AMR_AHRC_2020",
-      "themes": [
-        "Antimicrobial Resistance (AMR)"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "AMR AHRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2020,
-      "title": "Antimicrobial Resistance — Medical Research Council (AMR-MRC)",
-      "folderName": "AMR_MRC_2020",
-      "themes": [
-        "Antimicrobial Resistance (AMR)"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "AMR MRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2020,
-      "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS)",
-      "folderName": "CHORUS_2020",
-      "themes": [
-        "Digital Solution"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "CHORUS is a community health research project conducted in Budhanilkantha Ward 4 & 7. It includes household census data, family health records, GPS mapping data, and analysis code. Report and summary outputs are available; full datasets are available on request.",
-      "types": [
-        {
-          "name": ".pdf",
-          "count": 1
-        },
-        {
-          "name": ".docx",
-          "count": 1
-        },
-        {
-          "name": ".csv",
-          "count": 1
-        }
-      ],
-      "groups": [
-        {
-          "name": "Report",
-          "count": 1
-        },
-        {
-          "name": "Tools",
-          "count": 1
-        },
-        {
-          "name": "Datasets",
-          "count": 1
-        }
-      ],
-      "files": [
-        {
-          "name": "CHORUS Report",
-          "group": "Report",
-          "subfolder": "",
-          "type": ".pdf",
-          "access": "public",
-          "publicUrl": "https://zenodo.org/records/24332463/files/chorus-report.pdf?download=1"
-        },
-        {
-          "name": "Survey Questionnaire",
-          "group": "Tools",
-          "subfolder": "Quantitative Tools",
-          "type": ".docx",
-          "access": "request",
-          "publicUrl": ""
-        },
-        {
-          "name": "Household Survey Data",
-          "group": "Datasets",
-          "subfolder": "Final datasets",
-          "type": ".csv",
-          "access": "request",
-          "publicUrl": ""
-        }
-      ]
-    },
-    {
-      "year": 2020,
-      "title": "Micro Poll Project",
-      "folderName": "Micro_Poll_2020",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Micro Poll (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -2482,9 +3462,9 @@ window.HERD_CATALOG = {
       ]
     },
     {
-      "year": 2020,
-      "title": "Social Mobilization (Edinburgh)",
-      "folderName": "Social_Mobilization_Edinburgh_2020",
+      "year": 2014,
+      "title": "Remote Area Survey",
+      "folderName": "Remote_Area_Survey_2014",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -2546,1337 +3526,7 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "Social Mobilization (Edinburgh) (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2019,
-      "title": "Mass Drug Administration — Pre-Transmission Assessment Survey (MDA Pre-TAS)",
-      "folderName": "MDA_Pre_TAS_2019",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "MDA Pre TAS (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2019,
-      "title": "WHO-TDR Toolkit on Intersectional Gender Analysis (WHO TDR Toolkit)",
-      "folderName": "WHO_TDR_Toolkit_2019",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "WHO TDR Toolkit (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2018,
-      "title": "Acute Respiratory Infection Diagnostic Aid (ARIDA)",
-      "folderName": "ARIDA_2018",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "ARIDA (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2018,
-      "title": "Comprehensive Anaemia Programme and Personalized Therapies (CAPPT MRC)",
-      "folderName": "CAPPT_MRC_2018",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "CAPPT MRC (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2018,
-      "title": "Health Facility Stock-Out Survey",
-      "folderName": "Stock_Out_Survey_2018",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Stock Out Survey (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2018,
-      "title": "Jeevan Shakti Mela",
-      "folderName": "Jeevan_Shakti_Mela_2018",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Jeevan Shakti Mela (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2018,
-      "title": "Tuberculosis and Tobacco (TB & Tobacco) ",
-      "folderName": "TB_Tobacco_2018",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "TB Tobacco (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Communicable Diseases: Health Service Delivery (COMDIS-HSD)",
-      "folderName": "COMDIS_HSD_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "COMDIS HSD (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Community Arts Against Antibiotic Resistance in Nepal (CARAN)",
-      "folderName": "CARAN_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "CARAN (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Inspire2Care - Disability Prevention and Rehabilitation Programme (Inspire2Care)",
-      "folderName": "Inspire2Care_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Inspire2Care (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Medic Mobile Evaluation / Study (Medic Mobile)",
-      "folderName": "Medic_Mobile_2017",
-      "themes": [
-        "Digital Solution"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Medic Mobile (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Mobile Gamified App for Maternal, Child Health & Geohazards (MANTRA)",
-      "folderName": "MANTRA_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "MANTRA (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Nepal Health Sector Support Programme (NHSSP)",
-      "folderName": "NHSSP_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "NHSSP (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2017,
-      "title": "Surveys for Urban Equity (SUE)",
-      "folderName": "SUE_2017",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "SUE (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2016,
-      "title": "Diabetes Study (Denmark Collaboration)",
-      "folderName": "Diabetes_Denmark_2016",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Diabetes Denmark (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2016,
-      "title": "Health Worker Job Satisfaction Study (UCL)",
-      "folderName": "HW_Jobsatisfaction_UCL_2016",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "HW Job Satisfaction (UCL) (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2016,
-      "title": "Injury Survey",
-      "folderName": "Injury_Survey_2016",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Injury Survey (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2016,
-      "title": "Nepal Health Sector Support Programme Implementation Plan (NHSSPIP)",
-      "folderName": "NHSSPIP_2016",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "NHSSPIP (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2016,
-      "title": "Non-Communicable Diseases - Asia Pacific Observatory (NCD-APO)",
-      "folderName": "NCD_APO_2016",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "NCD APO (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "Remote Area Survey (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -3952,6 +3602,76 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2024,
+      "title": "Resilient and Equitable Health Workforce to Address Climate Threats (REACT)",
+      "folderName": "REACT_2024",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "REACT (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
       "year": 2016,
       "title": "Save the Children Study ",
       "folderName": "Save_The_Children_2016",
@@ -4017,6 +3737,286 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Save The Children (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2020,
+      "title": "Social Mobilization (Edinburgh)",
+      "folderName": "Social_Mobilization_Edinburgh_2020",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Social Mobilization (Edinburgh) (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2024,
+      "title": "Sugar-Sweetened Beverages (SSB) Packaging, Labelling & Policy Study (SSB)",
+      "folderName": "SSB_2024",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "SSB (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2017,
+      "title": "Surveys for Urban Equity (SUE)",
+      "folderName": "SUE_2017",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "SUE (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2015,
+      "title": "Third Party Monitoring",
+      "folderName": "Third_Party_Monitoring_2015",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Third Party Monitoring (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -4092,6 +4092,76 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2018,
+      "title": "Tuberculosis and Tobacco (TB & Tobacco) ",
+      "folderName": "TB_Tobacco_2018",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "TB Tobacco (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
       "year": 2016,
       "title": "UNICEF Programme / Study ",
       "folderName": "UNICEF_2016",
@@ -4157,6 +4227,76 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNICEF (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2015,
+      "title": "UNICEF Programme / Study",
+      "folderName": "UNICEF_2015",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "UNICEF (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -4233,286 +4373,6 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2015,
-      "title": "FACT",
-      "folderName": "FACT_2015",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "FACT (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2015,
-      "title": "Menstrual Hygiene Study",
-      "folderName": "Menstural_hygine_2015",
-      "themes": [
-        "Livelihoods and Health"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Menstrual Hygiene (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2015,
-      "title": "Third Party Monitoring",
-      "folderName": "Third_Party_Monitoring_2015",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "Third Party Monitoring (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2015,
-      "title": "UNICEF Programme / Study",
-      "folderName": "UNICEF_2015",
-      "themes": [
-        "Health Systems Strengthening"
-      ],
-      "folders": [
-        {
-          "name": "Data Collection Tools",
-          "groupKey": "Tools",
-          "subfolders": [
-            {
-              "name": "Qualitative Tools"
-            },
-            {
-              "name": "Quantitative Tools"
-            }
-          ]
-        },
-        {
-          "name": "Datasets",
-          "groupKey": "Datasets",
-          "subfolders": [
-            {
-              "name": "Final datasets"
-            },
-            {
-              "name": "GPS data"
-            },
-            {
-              "name": "Qualitative data"
-            },
-            {
-              "name": "Raw datasets"
-            },
-            {
-              "name": "Syntax"
-            },
-            {
-              "name": "Urban Health Equity Data"
-            }
-          ]
-        },
-        {
-          "name": "Field Manual",
-          "groupKey": "Field Manual",
-          "subfolders": []
-        },
-        {
-          "name": "Others",
-          "groupKey": "Others",
-          "subfolders": []
-        },
-        {
-          "name": "Publications",
-          "groupKey": "Publications",
-          "subfolders": []
-        },
-        {
-          "name": "Report",
-          "groupKey": "Report",
-          "subfolders": []
-        }
-      ],
-      "description": "UNICEF (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "types": [],
-      "groups": [],
-      "files": []
-    },
-    {
-      "year": 2015,
       "title": "UNOPS Post-Earthquake / Infrastructure Assessment (UNOPS)",
       "folderName": "UNOPS_2015",
       "themes": [
@@ -4577,6 +4437,146 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNOPS (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2024,
+      "title": "USAID Health Learning (USAID HL)",
+      "folderName": "USAID_HL_2024",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "USAID HL (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
+      "year": 2022,
+      "title": "USAID Health Policy and Systems Research Institutions (USAID HPSRIs) ",
+      "folderName": "USAID_HPSRI_2022",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "USAID HPSRI (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
@@ -4652,9 +4652,9 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
-      "year": 2014,
-      "title": "Access to Family Planning Services Study (DFID/USAID)",
-      "folderName": "Family_Planning_2014",
+      "year": 2019,
+      "title": "WHO-TDR Toolkit on Intersectional Gender Analysis (WHO TDR Toolkit)",
+      "folderName": "WHO_TDR_Toolkit_2019",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -4716,15 +4716,15 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "Family Planning (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "WHO TDR Toolkit (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
     },
     {
-      "year": 2014,
-      "title": "Remote Area Survey",
-      "folderName": "Remote_Area_Survey_2014",
+      "year": 2025,
+      "title": "YourVoice-TB: Arts-Based Mixed-Methods Study on TB Treatment (YourVoice TB)",
+      "folderName": "Yourvoice_TB_2025",
       "themes": [
         "Health Systems Strengthening"
       ],
@@ -4786,7 +4786,7 @@ window.HERD_CATALOG = {
           "subfolders": []
         }
       ],
-      "description": "Remote Area Survey (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "description": "YourVoice TB (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "types": [],
       "groups": [],
       "files": []
