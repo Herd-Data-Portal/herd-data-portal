@@ -298,7 +298,7 @@
     return card;
   }
 
-  function render() {
+function render() {
     const query = search.value.trim().toLocaleLowerCase();
     const selectedType = typeSelect.value;
     const filtered = projects.filter((project) => {
@@ -315,6 +315,16 @@
       ].filter(Boolean).join(" ").toLocaleLowerCase();
       return haystack.includes(query);
     });
+
+    filtered.sort((a, b) => {
+      const nameA = String(a.title || a.folderName || "").trim();
+      const nameB = String(b.title || b.folderName || "").trim();
+      return (
+        nameA.localeCompare(nameB, undefined, { sensitivity: "base", numeric: true }) ||
+        ((Number(b.year) || 0) - (Number(a.year) || 0))
+      );
+    });
+
     list.replaceChildren(...filtered.map(renderProject));
     emptyState.hidden = filtered.length > 0;
     document.getElementById("result-count").textContent = `${filtered.length} of ${projects.length} project folders`;
