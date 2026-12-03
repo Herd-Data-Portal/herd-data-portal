@@ -85,6 +85,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "ACCESS (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -155,6 +156,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Family Planning (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -225,6 +227,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "ARIDA (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -296,6 +299,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Analysis for Action is a five-year project (2023 to 2028), funded by Wellcome, which aims to equip National Statistical Offices (NSOs) with skills and tools to support evidence-based preparedness and response to health emergencies.",
+      "projectUrl": "",
       "types": [
         {
           "name": ".docx",
@@ -473,6 +477,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "AMR Stewardship (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -543,6 +548,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "AMR AHRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -613,6 +619,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "AMR MRC (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -683,6 +690,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Climate FCDO (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -753,6 +761,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "COMDIS HSD (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -823,6 +832,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "CARAN (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -893,6 +903,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "COSTAR (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -963,6 +974,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "CHORUS is a community health research project conducted in Budhanilkantha Ward 4 & 7. It includes household census data, family health records, GPS mapping data, and analysis code. Report and summary outputs are available; full datasets are available on request.",
+      "projectUrl": "",
       "types": [
         {
           "name": ".pdf",
@@ -1084,6 +1096,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "CAPPT MRC (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1154,6 +1167,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "DARWIN (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1225,6 +1239,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "DARWIN Extra (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1295,6 +1310,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Diabetes Denmark (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1366,6 +1382,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Federalism has reshaped Nepal’s health system, creating opportunities for more responsive services while adding complexity in coordination, governance, financing, and health workforce management at subnational levels. As Nepal prepares to graduate from Least Developed Country (LDC) status in 2026, strengthening the health system is essential for advancing Universal Health Coverage (UHC) and Sustainable Development Goals (SDGs). Addressing these challenges requires evidence-driven reforms, particularly in two critical areas: Human Resources for Health (HRH) and Health Taxation (HT). HRH shortages, maldistribution, weak retention, and fragmented planning continue to constrain service delivery. At the same time, HT remains an underused tool for reducing Non-Communicable Disease (NCD) risks and expanding fiscal space, as current taxes on tobacco, alcohol, SSBs and limited efforts on Industrially produced trans-fat (iTFA) elimination remain fragmented and weakly enforced.",
+      "projectUrl": "",
       "types": [
         {
           "name": ".docx",
@@ -1543,6 +1560,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "EQ5D (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1613,6 +1631,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "FACT (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1683,6 +1702,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "GEAR UP (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1753,6 +1773,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Stock Out Survey (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1823,6 +1844,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "HW Job Satisfaction (UCL) (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1893,6 +1915,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Injury Survey (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -1963,6 +1986,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Innovation Fund (UDI) (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2033,6 +2057,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Inspire2Care (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2103,6 +2128,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Jeevan Shakti Mela (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2173,6 +2199,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "KFW Sector Study (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2243,6 +2270,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "MDA Pre TAS (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2313,6 +2341,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Medic Mobile (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2383,6 +2412,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Menstrual Hygiene (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2453,6 +2483,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Micro Poll (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2523,6 +2554,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "MANTRA (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2593,6 +2625,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "NHSSP (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2663,6 +2696,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "NHSSPIP (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2733,6 +2767,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "NENAP (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2803,6 +2838,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "NCD APO (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -2874,6 +2910,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "The Participatory Engagement of City Communities Against Non-communicable Disease Risk in Bangladesh and Nepal (PECAN) Project is an implementation research initiative that aims to equip policymakers, practitioners and citizens with evidence-based, equitable and sustainable strategies for promoting health and reducing NCD risk. This project will provide a comparative case study on adaptation, application, and evaluation of Participatory Learning and Action (PLA) in cities in Nepal and Bangladesh. The research will focus primarily on outcomes of common Non-communicable Disease (NCD) risk, including diet, physical activity, tobacco and alcohol use, blood glucose, blood pressure, and Body Mass Index in representative population samples of adults aged 18 and above.",
+      "projectUrl": "",
       "types": [
         {
           "name": ".docx",
@@ -3088,6 +3125,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Healthcare accessibility is increasing worldwide as nations strive for Universal Health Coverage (UHC). However, access alone does not always translate to better health outcomes. Each year, five million people die from treatable conditions despite seeking medical care, highlighting critical gaps in the quality of care. This issue highlights the need for comprehensive assessments of health system performance that encompass both access and quality of care. In low- and middle-income countries (LMICs), current methods for measuring health system quality often fall short, focusing primarily on specific facilities or one-time population surveys. Consequently, there is a lack of understanding regarding the broader perspectives of healthcare users. The People’s Voice Survey (PVS), developed by the Quality Evidence for Health System Transformation (QuEST) Network, aims to fill this gap.  ",
+      "projectUrl": "",
       "types": [
         {
           "name": ".docx",
@@ -3261,6 +3299,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "PITCH (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3331,6 +3370,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Political Economy (WHO) (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3402,6 +3442,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "ReBUILD for Resilience is an international research consortium funded by the UK government, dedicated to strengthening resilience and building stronger systems for health across multiple levels and sectors in fragile and shock-prone settings, namely Lebanon, Myanmar, Nepal and Sierra Leone. ",
+      "projectUrl": "",
       "types": [
         {
           "name": ".pdf",
@@ -3547,6 +3588,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Remote Area Survey (2014) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3617,6 +3659,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "RiNGS (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3687,6 +3730,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "REACT (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3757,6 +3801,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Save The Children (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3827,6 +3872,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Social Mobilization (Edinburgh) (2020) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3897,6 +3943,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "SSB (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -3967,6 +4014,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "SUE (2017) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4037,6 +4085,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Third Party Monitoring (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4107,6 +4156,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Tobacco Cessation (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4177,6 +4227,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "TB Tobacco (2018) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4247,6 +4298,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNICEF (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4317,6 +4369,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNICEF (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4387,6 +4440,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNOPS NRA (2016) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4457,6 +4511,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "UNOPS (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4527,6 +4582,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "USAID HL (2024) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4597,6 +4653,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "USAID HPSRI (2022) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4667,6 +4724,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "VAWG (2015) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4737,6 +4795,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "WHO TDR Toolkit (2019) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
@@ -4807,6 +4866,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "YourVoice TB (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
+      "projectUrl": "",
       "types": [],
       "groups": [],
       "files": []
