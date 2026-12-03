@@ -1,6 +1,6 @@
 # HERD International — Research Data Portal
 
-**Live Portal:** [https://herd-data-portal.github.io/herd-data-portal/](https://herd-data-portal.github.io/herd-data-portal/)
+**Live Portal:** [https://herd-data-portal.herdint.workers.dev/)
 
 Welcome to **HERD International's Research Data Portal & Centre for Data Science Hub**. This platform helps researchers, students, and partners discover approved research resources, build practical data science skills, and collaborate on public health and development evidence in Nepal and beyond.
 
