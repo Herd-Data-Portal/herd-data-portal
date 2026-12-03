@@ -163,7 +163,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2024,
-      "title": "Analysis for Action (A4A)",
+      "title": "Analysis for Action (A4A) test",
       "folderName": "A4A_2024",
       "themes": [
         "Digital Solution",
