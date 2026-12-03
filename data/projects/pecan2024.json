@@ -10,7 +10,7 @@
   "files": [
     {
       "name": "PECAN Census Questionnaire",
-      "group": "Datasets",
+      "group": "Tools",
       "subfolder": "Quantitative Tools",
       "type": ".docx",
       "access": "public",
