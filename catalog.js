@@ -1382,8 +1382,12 @@ window.HERD_CATALOG = {
       ],
       "groups": [
         {
+          "name": "Tools",
+          "count": 1
+        },
+        {
           "name": "Datasets",
-          "count": 8
+          "count": 7
         },
         {
           "name": "Report",
@@ -1393,7 +1397,7 @@ window.HERD_CATALOG = {
       "files": [
         {
           "name": "D4I HRH Rapid Market Analysis Questionnaire",
-          "group": "Datasets",
+          "group": "Tools",
           "subfolder": "Quantitative Tools",
           "type": ".docx",
           "access": "public",
