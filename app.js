@@ -249,6 +249,16 @@
     } else {
       card.append(element("p", "folder-label", isReview ? "Folder label — project title and year not yet verified" : "HERD International project"));
     }
+    if (!isReview) {
+      const moreUrl = safeUrl(project.projectUrl);
+      if (moreUrl) {
+        const moreLink = element("a", "project-more-link", "View project details ↗");
+        moreLink.href = moreUrl;
+        moreLink.target = "_blank";
+        moreLink.rel = "noopener noreferrer";
+        card.append(moreLink);
+      }
+    }
     const contents = contentsFor(project);
     if (contents.length) {
       const row = element("div", "contents");
