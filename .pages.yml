@@ -15,7 +15,7 @@ content:
         - year
         - title
       default:
-        sort: year
+        sort: title
         order: asc
     fields:
       - name: year
