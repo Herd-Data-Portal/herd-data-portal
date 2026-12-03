@@ -72,8 +72,8 @@ def main() -> None:
             "files": cleaned_files,
         })
 
-    # Sort newest year first, then alphabetically by title
-    projects.sort(key=lambda p: (-p["year"], p["title"].lower()))
+    # Sort alphabetically by title (A -> Z), then newest year first
+    projects.sort(key=lambda p: (p["title"].strip().lower(), -p["year"]))
 
     catalog = {
         "mode": settings.get("mode", "public"),
