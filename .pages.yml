@@ -58,6 +58,12 @@ content:
         required: true
         description: "Short public summary approved for display on the catalogue."
 
+      - name: projectUrl
+        label: Project Website / Further Details URL (Optional)
+        type: string
+        required: false
+        description: "Optional link to the project page on herdint.com (e.g. https://herdint.com/...)."
+        
       - name: files
         label: Approved Files & Datasets
         type: object
