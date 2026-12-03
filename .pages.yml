@@ -16,7 +16,7 @@ content:
         - title
       default:
         sort: year
-        order: desc
+        order: asc
     fields:
       - name: year
         label: Project Year
