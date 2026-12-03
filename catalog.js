@@ -3112,8 +3112,12 @@ window.HERD_CATALOG = {
       ],
       "groups": [
         {
+          "name": "Tools",
+          "count": 1
+        },
+        {
           "name": "Datasets",
-          "count": 5
+          "count": 4
         },
         {
           "name": "Field Manual",
@@ -3127,7 +3131,7 @@ window.HERD_CATALOG = {
       "files": [
         {
           "name": "PVS Questionnaire",
-          "group": "Datasets",
+          "group": "Tools",
           "subfolder": "Quantitative Tools",
           "type": ".docx",
           "access": "public",
@@ -3410,14 +3414,18 @@ window.HERD_CATALOG = {
       ],
       "groups": [
         {
+          "name": "Tools",
+          "count": 1
+        },
+        {
           "name": "Datasets",
-          "count": 7
+          "count": 6
         }
       ],
       "files": [
         {
           "name": "Community Mapping Questionnaire",
-          "group": "Datasets",
+          "group": "Tools",
           "subfolder": "Quantitative Tools",
           "type": ".pdf",
           "access": "public",
