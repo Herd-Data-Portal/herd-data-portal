@@ -299,7 +299,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Analysis for Action is a five-year project (2023 to 2028), funded by Wellcome, which aims to equip National Statistical Offices (NSOs) with skills and tools to support evidence-based preparedness and response to health emergencies.",
-      "projectUrl": "",
+      "projectUrl": "https://herdint.com/our-work/analysis-for-action/",
       "types": [
         {
           "name": ".docx",
