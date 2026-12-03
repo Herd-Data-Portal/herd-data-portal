@@ -67,6 +67,7 @@ def main() -> None:
             "themes": raw.get("themes") or [],
             "folders": STANDARD_FOLDERS,
             "description": raw.get("description", ""),
+            "projectUrl": (raw.get("projectUrl") or "").strip(),
             "types": build_counts(cleaned_files, "type"),
             "groups": build_counts(cleaned_files, "group"),
             "files": cleaned_files,
