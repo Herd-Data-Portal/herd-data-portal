@@ -2910,7 +2910,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "The Participatory Engagement of City Communities Against Non-communicable Disease Risk in Bangladesh and Nepal (PECAN) Project is an implementation research initiative that aims to equip policymakers, practitioners and citizens with evidence-based, equitable and sustainable strategies for promoting health and reducing NCD risk. This project will provide a comparative case study on adaptation, application, and evaluation of Participatory Learning and Action (PLA) in cities in Nepal and Bangladesh. The research will focus primarily on outcomes of common Non-communicable Disease (NCD) risk, including diet, physical activity, tobacco and alcohol use, blood glucose, blood pressure, and Body Mass Index in representative population samples of adults aged 18 and above.",
-      "projectUrl": "https://herdint.com/our-work/",
+      "projectUrl": "https://herdint.com/our-work/participatory-engagement-of-city-communities-against-non-communicable-disease-risk-in-bangladesh-and-nepal-pecan/",
       "types": [
         {
           "name": ".docx",
