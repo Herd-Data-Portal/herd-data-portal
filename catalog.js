@@ -316,8 +316,12 @@ window.HERD_CATALOG = {
       ],
       "groups": [
         {
+          "name": "Tools",
+          "count": 1
+        },
+        {
           "name": "Datasets",
-          "count": 7
+          "count": 6
         },
         {
           "name": "Report",
@@ -331,7 +335,7 @@ window.HERD_CATALOG = {
       "files": [
         {
           "name": "Questionnaire English",
-          "group": "Datasets",
+          "group": "Tools",
           "subfolder": "Quantitative Tools",
           "type": ".docx",
           "access": "public",
