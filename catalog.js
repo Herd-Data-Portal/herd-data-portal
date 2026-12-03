@@ -2894,8 +2894,12 @@ window.HERD_CATALOG = {
       ],
       "groups": [
         {
+          "name": "Tools",
+          "count": 1
+        },
+        {
           "name": "Datasets",
-          "count": 11
+          "count": 10
         },
         {
           "name": "Field Manual",
@@ -2905,7 +2909,7 @@ window.HERD_CATALOG = {
       "files": [
         {
           "name": "PECAN Census Questionnaire",
-          "group": "Datasets",
+          "group": "Tools",
           "subfolder": "Quantitative Tools",
           "type": ".docx",
           "access": "public",
