@@ -910,7 +910,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2020,
-      "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS)",
+      "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS I)",
       "folderName": "CHORUS_2020",
       "themes": [
         "Digital Solution"
