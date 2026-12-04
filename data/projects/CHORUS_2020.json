@@ -1,11 +1,12 @@
 {
   "year": 2020,
-  "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS)",
+  "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS I)",
   "folderName": "CHORUS_2020",
   "themes": [
     "Digital Solution"
   ],
   "description": "CHORUS is a community health research project conducted in Budhanilkantha Ward 4 & 7. It includes household census data, family health records, GPS mapping data, and analysis code. Report and summary outputs are available; full datasets are available on request.",
+  "projectUrl": "https://herdint.com/our-work/community-led-responsive-and-effective-urban-heath-system-chorus/",
   "files": [
     {
       "name": "CHORUS Report",
@@ -28,6 +29,5 @@
       "type": ".csv",
       "access": "request"
     }
-  ],
-  "projectUrl": "https://herdint.com/our-work/community-led-responsive-and-effective-urban-heath-system-chorus/"
+  ]
 }
