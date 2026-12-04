@@ -2058,7 +2058,7 @@ window.HERD_CATALOG = {
         }
       ],
       "description": "Innovation Fund (UDI) (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-      "projectUrl": "https://herdint.com/wp-content/uploads/2024/08/Innovation-P2-Image-1024x683.jpg",
+      "projectUrl": "https://herdint.com/update/recognition-for-innovative-research-on-urban-deprivation-and-inequalities-in-nepal/",
       "types": [
         {
           "name": ".csv",
