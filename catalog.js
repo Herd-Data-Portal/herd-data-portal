@@ -2059,9 +2059,96 @@ window.HERD_CATALOG = {
       ],
       "description": "Innovation Fund (UDI) (2025) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "projectUrl": "https://herdint.com/wp-content/uploads/2024/08/Innovation-P2-Image-1024x683.jpg",
-      "types": [],
-      "groups": [],
-      "files": []
+      "types": [
+        {
+          "name": ".csv",
+          "count": 2
+        },
+        {
+          "name": ".ipynb",
+          "count": 1
+        },
+        {
+          "name": ".png",
+          "count": 3
+        },
+        {
+          "name": ".pdf",
+          "count": 1
+        }
+      ],
+      "groups": [
+        {
+          "name": "Datasets",
+          "count": 4
+        },
+        {
+          "name": "Others",
+          "count": 2
+        },
+        {
+          "name": "Publications",
+          "count": 1
+        }
+      ],
+      "files": [
+        {
+          "name": "UDI Urban Municipalities",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "UDI Calculation Python Code",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".ipynb",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "9 Domains Datasets",
+          "group": "Datasets",
+          "subfolder": "Raw datasets",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Domain Figures",
+          "group": "Datasets",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Radar and Bar Charts (Municipalities, Domain, Province Wise)",
+          "group": "Others",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Nepal UDI figure (Most - Least Deprived)",
+          "group": "Others",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "NHRC UDI Poster Presentation",
+          "group": "Publications",
+          "subfolder": "",
+          "type": ".pdf",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
     },
     {
       "year": 2017,
