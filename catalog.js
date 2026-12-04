@@ -909,6 +909,78 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2021,
+      "title": "Community-led Responsive and Effective Urban Health System (CHORUS-II: Urban Data Hub)",
+      "folderName": "CHORUS_II_2021",
+      "themes": [
+        "Digital Solution",
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "The growing numbers of urban poor around the world face several health challenges including the double burden of diseases, exposure to environmental and human-made hazards and limited access to quality and affordable health care. In the context of the urban poor being overlooked in data, programmes and policies, this study aims to strengthen the urban system in Nepal. This study is part of the community-led Responsive and Effective Urban Health System – CHORUS implemented by the International Research Project Consortium (RPC) in Bangladesh, Ghana, Nepal and Nigeria.",
+      "projectUrl": "https://herdint.com/our-work/urban-health-data-hub-promoting-evidence-use-in-urban-health-systems-in-budhanilkantha-municipality-chorus-ii/",
+      "types": [],
+      "groups": [],
+      "files": []
+    },
+    {
       "year": 2020,
       "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS I)",
       "folderName": "CHORUS_2020",
