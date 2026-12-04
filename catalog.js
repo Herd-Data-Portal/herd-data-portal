@@ -981,6 +981,148 @@ window.HERD_CATALOG = {
       "files": []
     },
     {
+      "year": 2022,
+      "title": "Community-led Responsive and Effective Urban Health System (CHORUS-II: Urban Health Equity)",
+      "folderName": "CHORUS_II_UHE_2022",
+      "themes": [
+        "Health Systems Strengthening"
+      ],
+      "folders": [
+        {
+          "name": "Data Collection Tools",
+          "groupKey": "Tools",
+          "subfolders": [
+            {
+              "name": "Qualitative Tools"
+            },
+            {
+              "name": "Quantitative Tools"
+            }
+          ]
+        },
+        {
+          "name": "Datasets",
+          "groupKey": "Datasets",
+          "subfolders": [
+            {
+              "name": "Final datasets"
+            },
+            {
+              "name": "GPS data"
+            },
+            {
+              "name": "Qualitative data"
+            },
+            {
+              "name": "Raw datasets"
+            },
+            {
+              "name": "Syntax"
+            },
+            {
+              "name": "Urban Health Equity Data"
+            }
+          ]
+        },
+        {
+          "name": "Field Manual",
+          "groupKey": "Field Manual",
+          "subfolders": []
+        },
+        {
+          "name": "Others",
+          "groupKey": "Others",
+          "subfolders": []
+        },
+        {
+          "name": "Publications",
+          "groupKey": "Publications",
+          "subfolders": []
+        },
+        {
+          "name": "Report",
+          "groupKey": "Report",
+          "subfolders": []
+        }
+      ],
+      "description": "Urban Health and Equity in Nepal: Analysing Social Determinants, Disease Prevalence, and Health Outcomes",
+      "projectUrl": "https://chorusurbanhealth.org/urban-health-and-equity-in-nepal-analysing-social-determinants-disease-prevalence-and-health-outcomes/",
+      "types": [
+        {
+          "name": ".R",
+          "count": 1
+        },
+        {
+          "name": ".xlsx",
+          "count": 3
+        },
+        {
+          "name": ".png",
+          "count": 2
+        }
+      ],
+      "groups": [
+        {
+          "name": "Datasets",
+          "count": 4
+        },
+        {
+          "name": "Others",
+          "count": 2
+        }
+      ],
+      "files": [
+        {
+          "name": "R code UHE Ward 4 and 7",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".R",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Budhanilkantha Ward 4 and 7 raw datasets",
+          "group": "Datasets",
+          "subfolder": "Raw datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Budhanilkantha ward 4 and 7 merged datasets",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "BMI Lorenz curve",
+          "group": "Others",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Decomposition Analysis Plot",
+          "group": "Others",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "BMI and Decomposition analysis results",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
+    },
+    {
       "year": 2020,
       "title": "Community-led Responsive and Effective Urban Health Systems (CHORUS I)",
       "folderName": "CHORUS_2020",
