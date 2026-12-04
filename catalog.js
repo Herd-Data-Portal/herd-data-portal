@@ -1852,7 +1852,7 @@ window.HERD_CATALOG = {
     },
     {
       "year": 2015,
-      "title": "FACT",
+      "title": "Formative Research on Fertility Awareness Through  Community Transformation(FACT)",
       "folderName": "FACT_2015",
       "themes": [
         "Health Systems Strengthening"
