@@ -976,9 +976,80 @@ window.HERD_CATALOG = {
       ],
       "description": "The growing numbers of urban poor around the world face several health challenges including the double burden of diseases, exposure to environmental and human-made hazards and limited access to quality and affordable health care. In the context of the urban poor being overlooked in data, programmes and policies, this study aims to strengthen the urban system in Nepal. This study is part of the community-led Responsive and Effective Urban Health System – CHORUS implemented by the International Research Project Consortium (RPC) in Bangladesh, Ghana, Nepal and Nigeria.",
       "projectUrl": "https://herdint.com/our-work/urban-health-data-hub-promoting-evidence-use-in-urban-health-systems-in-budhanilkantha-municipality-chorus-ii/",
-      "types": [],
-      "groups": [],
-      "files": []
+      "types": [
+        {
+          "name": ".csv",
+          "count": 2
+        },
+        {
+          "name": ".png",
+          "count": 1
+        },
+        {
+          "name": ".docx",
+          "count": 1
+        },
+        {
+          "name": ".pdf",
+          "count": 1
+        }
+      ],
+      "groups": [
+        {
+          "name": "Datasets",
+          "count": 2
+        },
+        {
+          "name": "Others",
+          "count": 1
+        },
+        {
+          "name": "Report",
+          "count": 2
+        }
+      ],
+      "files": [
+        {
+          "name": "Budhanilkantha Family Health Folder (Ward 4 and 7)",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Budhanilkantha Study Area Map",
+          "group": "Others",
+          "subfolder": "",
+          "type": ".png",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "CHORUS II Main Paper",
+          "group": "Report",
+          "subfolder": "",
+          "type": ".docx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Health Facility Assetment",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Household Census in Ward 4 of Budhanilkantha Municipality",
+          "group": "Report",
+          "subfolder": "",
+          "type": ".pdf",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
     },
     {
       "year": 2022,
