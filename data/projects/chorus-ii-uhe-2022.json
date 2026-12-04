@@ -1,0 +1,52 @@
+{
+  "year": 2022,
+  "title": "Community-led Responsive and Effective Urban Health System (CHORUS-II: Urban Health Equity)",
+  "folderName": "CHORUS_II_UHE_2022",
+  "themes": [
+    "Health Systems Strengthening"
+  ],
+  "description": "Urban Health and Equity in Nepal: Analysing Social Determinants, Disease Prevalence, and Health Outcomes",
+  "projectUrl": "https://chorusurbanhealth.org/urban-health-and-equity-in-nepal-analysing-social-determinants-disease-prevalence-and-health-outcomes/",
+  "files": [
+    {
+      "name": "R code UHE Ward 4 and 7",
+      "group": "Datasets",
+      "subfolder": "Syntax",
+      "type": ".R",
+      "access": "request"
+    },
+    {
+      "name": "Budhanilkantha Ward 4 and 7 raw datasets",
+      "group": "Datasets",
+      "subfolder": "Raw datasets",
+      "type": ".xlsx",
+      "access": "request"
+    },
+    {
+      "name": "Budhanilkantha ward 4 and 7 merged datasets",
+      "group": "Datasets",
+      "subfolder": "Final datasets",
+      "type": ".xlsx",
+      "access": "request"
+    },
+    {
+      "name": "BMI Lorenz curve",
+      "group": "Others",
+      "type": ".png",
+      "access": "request"
+    },
+    {
+      "name": "Decomposition Analysis Plot",
+      "group": "Others",
+      "type": ".png",
+      "access": "request"
+    },
+    {
+      "name": "BMI and Decomposition analysis results",
+      "group": "Datasets",
+      "subfolder": "Final datasets",
+      "type": ".xlsx",
+      "access": "request"
+    }
+  ]
+}
