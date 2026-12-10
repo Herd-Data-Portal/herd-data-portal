@@ -6,5 +6,64 @@
     "Health Systems Strengthening"
   ],
   "description": "COSTAR (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
-  "projectUrl": "https://herdint.com/our-work/costar/"
+  "projectUrl": "https://herdint.com/our-work/costar/",
+  "files": [
+    {
+      "name": "Costar Questionnaire",
+      "group": "Tools",
+      "subfolder": "Quantitative Tools",
+      "type": ".pdf",
+      "access": "public",
+      "publicUrl": "https://zenodo.org/records/25045980/files/Costar%20Questionnaire.pdf?download=1"
+    },
+    {
+      "name": "Private Health Facilities HR Roster_STATA16",
+      "group": "Datasets",
+      "subfolder": "Final datasets",
+      "type": ".do",
+      "access": "request"
+    },
+    {
+      "name": "Coster Mapping Dataset_STATA16",
+      "group": "Datasets",
+      "subfolder": "Final datasets",
+      "type": ".do",
+      "access": "request"
+    },
+    {
+      "name": "Costar Mapping GPSlocation",
+      "group": "Datasets",
+      "subfolder": "GPS data",
+      "type": ".csv",
+      "access": "request"
+    },
+    {
+      "name": "Costar Map Data",
+      "group": "Datasets",
+      "subfolder": "Raw datasets",
+      "type": ".xlsx",
+      "access": "request"
+    },
+    {
+      "name": "Staff Datasets",
+      "group": "Datasets",
+      "subfolder": "Raw datasets",
+      "type": ".xlsx",
+      "access": "request"
+    },
+    {
+      "name": "Staff Roster Analysis",
+      "group": "Datasets",
+      "subfolder": "Syntax",
+      "type": ".do",
+      "access": "request"
+    },
+    {
+      "name": "Data Analysis for Manuscript for Overall",
+      "group": "Datasets",
+      "subfolder": "Syntax",
+      "type": ".do",
+      "access": "request"
+    }
+  ]
 }
