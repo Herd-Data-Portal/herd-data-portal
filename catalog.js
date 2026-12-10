@@ -904,9 +904,100 @@ window.HERD_CATALOG = {
       ],
       "description": "COSTAR (2021) is a HERD International research project. Project overview and approved public resources or request-only datasets will be updated following review.",
       "projectUrl": "https://herdint.com/our-work/costar/",
-      "types": [],
-      "groups": [],
-      "files": []
+      "types": [
+        {
+          "name": ".pdf",
+          "count": 1
+        },
+        {
+          "name": ".do",
+          "count": 4
+        },
+        {
+          "name": ".csv",
+          "count": 1
+        },
+        {
+          "name": ".xlsx",
+          "count": 2
+        }
+      ],
+      "groups": [
+        {
+          "name": "Tools",
+          "count": 1
+        },
+        {
+          "name": "Datasets",
+          "count": 7
+        }
+      ],
+      "files": [
+        {
+          "name": "Costar Questionnaire",
+          "group": "Tools",
+          "subfolder": "Quantitative Tools",
+          "type": ".pdf",
+          "access": "public",
+          "publicUrl": "https://zenodo.org/records/25045980/files/Costar%20Questionnaire.pdf?download=1"
+        },
+        {
+          "name": "Private Health Facilities HR Roster_STATA16",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".do",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Coster Mapping Dataset_STATA16",
+          "group": "Datasets",
+          "subfolder": "Final datasets",
+          "type": ".do",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Costar Mapping GPSlocation",
+          "group": "Datasets",
+          "subfolder": "GPS data",
+          "type": ".csv",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Costar Map Data",
+          "group": "Datasets",
+          "subfolder": "Raw datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Staff Datasets",
+          "group": "Datasets",
+          "subfolder": "Raw datasets",
+          "type": ".xlsx",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Staff Roster Analysis",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".do",
+          "access": "request",
+          "publicUrl": ""
+        },
+        {
+          "name": "Data Analysis for Manuscript for Overall",
+          "group": "Datasets",
+          "subfolder": "Syntax",
+          "type": ".do",
+          "access": "request",
+          "publicUrl": ""
+        }
+      ]
     },
     {
       "year": 2021,
